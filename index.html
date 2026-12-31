@@ -260,7 +260,7 @@ addEventListener('keydown',e=>{if(e.key=='Escape'&&drag){justDragged=true;endDra
 $('#grid').addEventListener('click',e=>{const c=e.target.closest('.day');if(c&&!justDragged)openCard(+c.dataset.day)});
 
 /* ---- card dialog ---- */
-const privacy=()=>S.shareNotes?'Notes and impressions are synced to the public repo.':'Notes and impressions stay in this browser unless you include them in Sync.';
+const privacy=()=>S.shareNotes?(token?'Notes and impressions sync to the public repo, where anyone can read them.':'Saved in this browser only for now. Once you connect Sync, notes and impressions go to the public repo.'):'Notes and impressions stay in this browser unless you include them in Sync.';
 function openCard(day,write){
   const id=S.order[day-1];if(!id)return;current=id;
   const p=S.projects[id];

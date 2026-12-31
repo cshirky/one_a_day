@@ -34,8 +34,8 @@
   "month-review-2"
  ],
  "orderU": 0,
- "shareNotes": false,
- "shareU": 0,
+ "shareNotes": true,
+ "shareU": 1798679273289,
  "projects": {
   "word-clock": {
    "title": "A clock that speaks in words",

@@ -10,7 +10,7 @@ Thirty-one days of making things with AI, January 2027: https://cshirky.github.i
 
 Edits save in the browser. To save them here too, choose Connect Sync on the page and paste a fine-grained GitHub token limited to this repo, with Contents set to read and write. Do that once per browser. The token stays in that browser's storage, which is shared by every page on `cshirky.github.io`, so keep it limited to this repo and give it an expiry date.
 
-Notes and impressions are left out of sync unless you turn them on, because this repo is public.
+Notes and impressions sync to `plan.json` too, so anyone can read them here. To keep them out, turn off “Include notes and impressions in sync” in the page's sync settings; earlier versions stay in the repo's history.
 
 ## Emails
 
