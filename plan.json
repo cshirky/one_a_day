@@ -166,14 +166,18 @@
    "t": {}
   },
   "syllabus-lab-2": {
-   "title": "Extract",
-   "blurb": "Have AI pull out readings, assignments and policies as structured data. Hand-check five to measure the error rate.",
-   "goal": "You have a table, and you know how wrong it is.",
+   "title": "",
+   "blurb": "",
+   "goal": "",
    "series": "Syllabus lab",
    "part": 2,
    "of": 4,
    "done": false,
-   "t": {}
+   "t": {
+    "title": 1798736560704,
+    "blurb": 1798736560704,
+    "goal": 1798736560704
+   }
   },
   "syllabus-lab-3": {
    "title": "Explore",
@@ -196,11 +200,15 @@
    "t": {}
   },
   "poster": {
-   "title": "A generative poster",
-   "blurb": "Write code that draws a poster for an imaginary lecture, different on every reload, and good enough to print.",
-   "goal": "One version is worth putting on a wall.",
+   "title": "",
+   "blurb": "",
+   "goal": "",
    "done": false,
-   "t": {}
+   "t": {
+    "title": 1798736560704,
+    "blurb": 1798736560704,
+    "goal": 1798736560704
+   }
   },
   "double-point-grid-calculator": {
    "title": "PAINT: Double point grid calculator",
