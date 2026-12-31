@@ -12,7 +12,7 @@
   "video-ocr-yu-lizhongs-book",
   "single-point-grid-calculator",
   "arguing-chart",
-  "bake-off",
+  "mulligan",
   "syllabus-lab-1",
   "syllabus-lab-2",
   "syllabus-lab-3",
@@ -33,7 +33,7 @@
   "prepare-college-networks",
   "publish-the-month"
  ],
- "orderU": 1798691281813,
+ "orderU": 1798736045656,
  "shareNotes": true,
  "shareU": 1798679273289,
  "projects": {
@@ -138,12 +138,16 @@
    "done": false,
    "t": {}
   },
-  "bake-off": {
-   "title": "Blind prompt bake-off",
-   "blurb": "Send one prompt to several models, shuffle the answers, pick a favorite, and only then see who wrote it.",
-   "goal": "You've judged ten rounds and written down what surprised you.",
+  "mulligan": {
+   "title": "Mulligan",
+   "blurb": "A free day with nothing planned. If there's a day you can't do a project, swap this one onto it.",
+   "goal": "You took the day off, or used it to catch up.",
    "done": false,
-   "t": {}
+   "t": {
+    "title": 1798736045656,
+    "blurb": 1798736045656,
+    "goal": 1798736045656
+   }
   },
   "syllabus-lab-1": {
    "title": "Collect",
