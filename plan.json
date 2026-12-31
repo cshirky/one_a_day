@@ -229,11 +229,11 @@
   },
   "recipe-list": {
    "title": "CAPTURE: OCR Chinese writing",
-   "blurb": "OCR the photos of the old chin",
+   "blurb": "OCR the photos of the old C",
    "goal": "",
    "done": false,
    "t": {
-    "blurb": 1798760500505,
+    "blurb": 1798760502210,
     "goal": 1798737182250,
     "title": 1798760487953
    }
