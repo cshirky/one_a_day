@@ -95,11 +95,13 @@
    }
   },
   "wiki-drama": {
-   "title": "Wikipedia drama",
+   "title": "INTERFACE: Wikipedia drama",
    "blurb": "Pick one contentious Wikipedia article and have AI find the turning points in its revision history (edit wars, rewrites, vandalism). Check its story against the talk page, then lay the moments out as a one-page timeline.",
    "goal": "The timeline has at least five moments you believe, each linked to the edit itself.",
    "done": false,
-   "t": {}
+   "t": {
+    "title": 1798736253817
+   }
   },
   "ubu": {
    "title": "STAGE: Ubu",
@@ -132,11 +134,13 @@
    }
   },
   "arguing-chart": {
-   "title": "The chart that argues back",
+   "title": "INTERFACE: The chart that argues back",
    "blurb": "Load a dataset, make a chart, and have AI write the strongest honest case against what the chart seems to show.",
    "goal": "One chart has changed your mind, or failed to for a good reason.",
    "done": false,
-   "t": {}
+   "t": {
+    "title": 1798736253817
+   }
   },
   "mulligan": {
    "title": "Mulligan",
