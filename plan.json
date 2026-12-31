@@ -181,7 +181,7 @@
    }
   },
   "syllabus-lab-3": {
-   "title": "Explore",
+   "title": "SYLLABUS: Explore",
    "blurb": "Build an interactive view: which readings recur, which appear only once, and what gets assigned in week one.",
    "goal": "You can answer a question you couldn't answer on day one.",
    "series": "Syllabus lab",
@@ -189,7 +189,8 @@
    "of": 3,
    "done": false,
    "t": {
-    "series": 1798736697838
+    "series": 1798736697838,
+    "title": 1798745432575
    }
   },
   "syllabus-lab-4": {
