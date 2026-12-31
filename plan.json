@@ -39,24 +39,33 @@
  "projects": {
   "rust-application-to-look-for-changed-files": {
    "title": "CODE: Rust application to look for changed .files",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Write a small Rust command-line tool that scans your home folder for dotfiles and lists the ones that were added, edited or deleted since the last time it ran.",
+   "goal": "You edit one dotfile, run the tool, and it names that file and nothing else.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "new-interfaces-for-describing-college-data": {
    "title": "INTERFACE: New interfaces for describing college data",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Take one college and describe it three ways without a table or a standard chart: say, as a paragraph, a picture and a set of questions. Use the same numbers in all three.",
+   "goal": "Somebody who doesn't know the college can tell you what it's like from one of them.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "make-a-punch-and-judy-interface": {
    "title": "STAGE: Make a Punch and Judy interface",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Build a puppet booth in the browser: a striped stage, Punch, Judy and a crocodile, with keys or buttons to move them, make them speak and swing the stick.",
+   "goal": "You can perform a one-minute show live, with at least one good whack.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "recipe-timeline": {
    "title": "Recipes as timelines",
@@ -67,17 +76,23 @@
   },
   "kaspar": {
    "title": "STAGE: Kaspar",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Stage one short stretch of Peter Handke's Kaspar on screen: Kaspar has his single sentence, and the prompters' voices work on him until it starts to come apart.",
+   "goal": "It plays for two minutes without you touching it, and you can hear the sentence break down.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "london-and-rome": {
    "title": "STAGE: London and Rome",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Stage one scene of Donald Barthelme's “To London and Rome” as a grid of screens, with the characters, the narrator and the props each in their own cell. Give the silences as much care as the lines.",
+   "goal": "One scene plays from start to finish, and the pauses land.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "wiki-drama": {
    "title": "Wikipedia drama",
@@ -88,24 +103,33 @@
   },
   "ubu": {
    "title": "STAGE: Ubu",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Stage the opening scene of Alfred Jarry's Ubu Roi with crude cut-out puppets, placards in place of scenery, and voices as rude as the drawings.",
+   "goal": "The scene runs through, and the first word gets a laugh.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "video-ocr-yu-lizhongs-book": {
    "title": "CAPTURE: Video OCR Yu Lizhong's book",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Film yourself turning the pages of Yu Lizhong's book, then have AI pick the sharpest frame of each page, read the text and put it in order. Start with ten pages before filming the rest.",
+   "goal": "You have the text of ten pages in order, and you've checked two of them against the book.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "single-point-grid-calculator": {
    "title": "PAINT: Single point grid calculator",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Build a one-point perspective tool for painting: enter the canvas size, horizon and vanishing point, and get a grid with the measurements to mark along each edge.",
+   "goal": "You've drawn the grid on a real surface from its numbers, and the lines meet where they should.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "arguing-chart": {
    "title": "The chart that argues back",
@@ -170,24 +194,33 @@
   },
   "double-point-grid-calculator": {
    "title": "PAINT: Double point grid calculator",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Extend the one-point calculator to two vanishing points, including points that fall off the canvas, where you can't just run a string to them.",
+   "goal": "You can draw a convincing box on a real surface using only marks along the canvas edges.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "recipe-list": {
    "title": "INTERFACE: Recipe list",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Make one page that lists all your recipes and is quick to search on a phone, by name, by ingredient and by how long each one takes.",
+   "goal": "You can find something to cook tonight in under ten seconds.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "fridge-recipes": {
    "title": "CAPTURE: Fridge recipes",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Photograph the recipes stuck to the fridge, have AI transcribe them, and add them to the recipe list. Keep the handwritten changes, since those are the best part.",
+   "goal": "Every recipe on the fridge is in the list, with its quantities checked against the paper.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "museum-mystery-1": {
    "title": "Plot it",
@@ -221,17 +254,23 @@
   },
   "update-books-list-with-new-photos": {
    "title": "CAPTURE: Update books list with new photos",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Photograph the shelves you haven't covered yet and run the pictures through the book cover script. Fix the titles it misreads and retry the lookups that failed.",
+   "goal": "Every book in the new photos is in the list once, with no duplicates.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "add-kindle-books-to-books": {
    "title": "CAPTURE: Add Kindle books to books",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Export your Kindle library and merge it into the books list, marking which books you own on paper, on Kindle or both.",
+   "goal": "One list covers both, and you know how many books you bought twice.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "odd-data": {
    "title": "An odd dataset",
@@ -242,31 +281,43 @@
   },
   "make-kindle-notes-db": {
    "title": "CAPTURE: Make kindle notes db",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Gather your Kindle highlights and notes into one small database, each tied to its book, with a search box on top.",
+   "goal": "You search for an idea and find a passage you'd forgotten you marked.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "improve-college-lookup": {
    "title": "INTERFACE: Improve college lookup",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Watch yourself look up five colleges on the higher-ed site, including one with a nickname and one you misspell. Write down where it gets in the way, then fix the worst three problems.",
+   "goal": "All five searches find the right college on the first try.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "college-compare-tools": {
    "title": "INTERFACE: College compare tools",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Pick two or three colleges a student might really be torn between, and build a comparison that leads with the differences that matter instead of listing every number.",
+   "goal": "It gives you a clear one-sentence reason to choose each college.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "prepare-college-networks": {
    "title": "INTERFACE: Prepare college networks",
-   "blurb": "",
-   "goal": "",
+   "blurb": "Get the college networks ready to show people: fix the schools whose networks come up nearly empty, such as BYU and Wheaton, then pick the strongest of the five views.",
+   "goal": "Ten very different colleges each get a network you'd defend, in one view.",
    "done": false,
-   "t": {}
+   "t": {
+    "blurb": 1798735616711,
+    "goal": 1798735616711
+   }
   },
   "publish-the-month": {
    "title": "Publish the month",
