@@ -68,11 +68,13 @@
    }
   },
   "recipe-timeline": {
-   "title": "Recipes as timelines",
+   "title": "INTERFACE: Recipes as timelines",
    "blurb": "Paste in a recipe and get back a picture of it: what happens in parallel, what waits, and when your hands are actually busy.",
    "goal": "You could cook dinner from the drawing alone.",
    "done": false,
-   "t": {}
+   "t": {
+    "title": 1798736272607
+   }
   },
   "kaspar": {
    "title": "STAGE: Kaspar",
