@@ -230,11 +230,11 @@
   "recipe-list": {
    "title": "CAPTURE: OCR Chinese writing",
    "blurb": "OCR the photos of the old Chinese document I have",
-   "goal": "I can re",
+   "goal": "I can read the tex",
    "done": false,
    "t": {
     "blurb": 1798760510979,
-    "goal": 1798760514514,
+    "goal": 1798760515946,
     "title": 1798760487953
    }
   },
