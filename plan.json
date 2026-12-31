@@ -228,14 +228,14 @@
    }
   },
   "recipe-list": {
-   "title": "CAPTURE: OCR Chinese writing",
+   "title": "CAPTURE: OCR & translate Chinese writing",
    "blurb": "OCR the photos of the old Chinese document I have",
    "goal": "I can read the text, or it proves un",
    "done": false,
    "t": {
     "blurb": 1798760510979,
     "goal": 1798760519018,
-    "title": 1798760487953
+    "title": 1798760529204
    }
   },
   "fridge-recipes": {
