@@ -307,11 +307,13 @@
    }
   },
   "odd-data": {
-   "title": "An odd dataset",
+   "title": "DATA: An odd dataset",
    "blurb": "Find the strangest public dataset you can and give it a proper dashboard, taken completely seriously.",
    "goal": "The page contains one genuinely interesting finding.",
    "done": false,
-   "t": {}
+   "t": {
+    "title": 1798760658075
+   }
   },
   "make-kindle-notes-db": {
    "title": "CAPTURE: Make kindle notes db",
