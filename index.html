@@ -101,7 +101,7 @@ dialog a{color:var(--s3)}ol{padding-left:1.3em}li{margin:5px 0}#grid>li{margin:0
 
 <script>
 const REPO='cshirky/one_a_day', FILE='plan.json', KEY='one_a_day.plan', TOK='one_a_day.token';
-const DATE=d=>new Date(2027,0,d), PRIVATE=['notes','impression'], FIELDS=['title','blurb','goal','done',...PRIVATE];
+const DATE=d=>new Date(2027,0,d), PRIVATE=['notes','impression'], FIELDS=['title','blurb','goal','done',...PRIVATE], SERIES=['series','part','of'];
 const $=s=>document.querySelector(s), el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 let S=null, edits=0, timer, syncing=false, current=null, statusText='';
 let token=localStorage.getItem(TOK)||'';
@@ -115,6 +115,7 @@ function merge(a,b){
     const o=out.projects[id], n=b.projects[id];
     if(!o){out.projects[id]=structuredClone(n);continue}
     for(const f of FIELDS)if((n.t?.[f]||0)>(o.t[f]||0)){o[f]=n[f];o.t[f]=n.t[f]}
+    if((n.t?.series||0)>(o.t.series||0)){for(const f of SERIES)if(f in n)o[f]=n[f];else delete o[f];o.t.series=n.t.series} // series, part and total change together
   }
   return out;
 }

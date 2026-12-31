@@ -161,22 +161,22 @@
    "goal": "Every syllabus is in one folder in one format.",
    "series": "Syllabus lab",
    "part": 1,
-   "of": 4,
+   "of": 3,
    "done": false,
-   "t": {}
+   "t": {
+    "series": 1798736697838
+   }
   },
   "syllabus-lab-2": {
    "title": "",
    "blurb": "",
    "goal": "",
-   "series": "Syllabus lab",
-   "part": 2,
-   "of": 4,
    "done": false,
    "t": {
     "title": 1798736560704,
     "blurb": 1798736560704,
-    "goal": 1798736560704
+    "goal": 1798736560704,
+    "series": 1798736697838
    }
   },
   "syllabus-lab-3": {
@@ -184,20 +184,24 @@
    "blurb": "Build an interactive view: which readings recur, which appear only once, and what gets assigned in week one.",
    "goal": "You can answer a question you couldn't answer on day one.",
    "series": "Syllabus lab",
-   "part": 3,
-   "of": 4,
+   "part": 2,
+   "of": 3,
    "done": false,
-   "t": {}
+   "t": {
+    "series": 1798736697838
+   }
   },
   "syllabus-lab-4": {
    "title": "Generate",
    "blurb": "Use the collection to draft a syllabus for a course that doesn't exist yet, with every reading verified as real.",
    "goal": "A colleague could read it without spotting the seams.",
    "series": "Syllabus lab",
-   "part": 4,
-   "of": 4,
+   "part": 3,
+   "of": 3,
    "done": false,
-   "t": {}
+   "t": {
+    "series": 1798736697838
+   }
   },
   "poster": {
    "title": "",
