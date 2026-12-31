@@ -103,7 +103,7 @@
   },
   "terminal-postcard": {
    "title": "Terminal postcards",
-   "blurb": "A command that turns a photo and a short message into a colourful text-mode postcard you can paste to a friend.",
+   "blurb": "A command that turns a photo and a short message into a colorful text-mode postcard you can paste to a friend.",
    "goal": "You've sent one to somebody.",
    "done": false,
    "t": {}
@@ -137,7 +137,7 @@
   },
   "bake-off": {
    "title": "Blind prompt bake-off",
-   "blurb": "Send one prompt to several models, shuffle the answers, pick a favourite, and only then see who wrote it.",
+   "blurb": "Send one prompt to several models, shuffle the answers, pick a favorite, and only then see who wrote it.",
    "goal": "You've judged ten rounds and written down what surprised you.",
    "done": false,
    "t": {}
@@ -190,7 +190,7 @@
    "t": {}
   },
   "decade-palette": {
-   "title": "The colour of a decade",
+   "title": "The color of a decade",
    "blurb": "Extract palettes from open-access paintings, decade by decade, and lay them out as one long stripe.",
    "goal": "You can point at the stripe and say something true about art history.",
    "done": false,
@@ -198,7 +198,7 @@
   },
   "book-spines": {
    "title": "A shelf of spines",
-   "blurb": "Turn a list of books you've read into a drawn bookshelf, where thickness is page count and colour is mood.",
+   "blurb": "Turn a list of books you've read into a drawn bookshelf, where thickness is page count and color is mood.",
    "goal": "Your last 20 books are on the shelf.",
    "done": false,
    "t": {}
