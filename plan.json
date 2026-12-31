@@ -245,34 +245,40 @@
    }
   },
   "museum-mystery-1": {
-   "title": "Plot it",
+   "title": "MoMA: Plot it",
    "blurb": "Design a short detective game set in a museum where each clue is a detail in a real artwork.",
    "goal": "The whole mystery works on paper, solution included.",
    "series": "Museum mystery",
    "part": 1,
    "of": 3,
    "done": false,
-   "t": {}
+   "t": {
+    "title": 1798737099015
+   }
   },
   "museum-mystery-2": {
-   "title": "Make it playable",
+   "title": "MoMA: Make it playable",
    "blurb": "Build the rooms, the zoomable paintings and the notebook that tracks clues.",
    "goal": "You can play from start to finish, ugly but working.",
    "series": "Museum mystery",
    "part": 2,
    "of": 3,
    "done": false,
-   "t": {}
+   "t": {
+    "title": 1798737099015
+   }
   },
   "museum-mystery-3": {
-   "title": "Watch someone play",
+   "title": "MoMA: Watch someone play",
    "blurb": "Hand it to one person, say nothing, take notes, and fix the three worst problems.",
    "goal": "Somebody else has solved it.",
    "series": "Museum mystery",
    "part": 3,
    "of": 3,
    "done": false,
-   "t": {}
+   "t": {
+    "title": 1798737099015
+   }
   },
   "update-books-list-with-new-photos": {
    "title": "CAPTURE: Update books list with new photos",
