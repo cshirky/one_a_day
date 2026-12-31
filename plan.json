@@ -2,38 +2,38 @@
  "month": "2027-01",
  "order": [
   "rust-application-to-look-for-changed-files",
-  "new-interfaces-for-describing-college-data",
   "make-a-punch-and-judy-interface",
-  "recipe-timeline",
-  "kaspar",
   "london-and-rome",
-  "wiki-drama",
-  "ubu",
-  "video-ocr-yu-lizhongs-book",
-  "single-point-grid-calculator",
-  "arguing-chart",
-  "mulligan",
-  "syllabus-lab-1",
-  "syllabus-lab-2",
-  "syllabus-lab-3",
-  "syllabus-lab-4",
-  "poster",
-  "double-point-grid-calculator",
-  "recipe-list",
-  "fridge-recipes",
+  "recipe-timeline",
   "museum-mystery-1",
+  "fridge-recipes",
   "museum-mystery-2",
   "museum-mystery-3",
-  "update-books-list-with-new-photos",
-  "add-kindle-books-to-books",
-  "odd-data",
-  "make-kindle-notes-db",
+  "kaspar",
+  "ubu",
+  "single-point-grid-calculator",
+  "double-point-grid-calculator",
+  "arguing-chart",
+  "prepare-college-networks",
+  "syllabus-lab-1",
+  "syllabus-lab-3",
+  "syllabus-lab-4",
   "improve-college-lookup",
   "college-compare-tools",
-  "prepare-college-networks",
+  "new-interfaces-for-describing-college-data",
+  "update-books-list-with-new-photos",
+  "add-kindle-books-to-books",
+  "make-kindle-notes-db",
+  "video-ocr-yu-lizhongs-book",
+  "wiki-drama",
+  "odd-data",
+  "recipe-list",
+  "syllabus-lab-2",
+  "poster",
+  "mulligan",
   "publish-the-month"
  ],
- "orderU": 1798736045656,
+ "orderU": 1798737218393,
  "shareNotes": true,
  "shareU": 1798679273289,
  "projects": {
@@ -59,22 +59,26 @@
   },
   "make-a-punch-and-judy-interface": {
    "title": "STAGE: Make a Punch and Judy interface",
-   "blurb": "Build a puppet booth in the browser: a striped stage, Punch, Judy and a crocodile, with keys or buttons to move them, make them speak and swing the stick.",
-   "goal": "You can perform a one-minute show live, with at least one good whack.",
+   "blurb": "Build a grid for hosting scripted video",
+   "goal": "You can load To London and Rome",
    "done": false,
    "t": {
-    "blurb": 1798735616711,
-    "goal": 1798735616711
+    "blurb": 1798744100186,
+    "goal": 1798736722356
    }
   },
   "recipe-timeline": {
-   "title": "INTERFACE: Recipes as timelines",
-   "blurb": "Paste in a recipe and get back a picture of it: what happens in parallel, what waits, and when your hands are actually busy.",
-   "goal": "You could cook dinner from the drawing alone.",
+   "title": "INTERFACE: Recipe book interface",
+   "blurb": "Take my existing recipe docs and make a starrable and dragable front-end interface wtih tags. Serch on phone",
+   "goal": "I can select 3 recipes that get made in one dinner, and call up all vegan recipes together",
    "done": false,
    "t": {
-    "title": 1798736272607
-   }
+    "title": 1798736365725,
+    "blurb": 1798737057404,
+    "goal": 1798736064575,
+    "notes": 1798736077619
+   },
+   "notes": "doc and spreadsheet views?"
   },
   "kaspar": {
    "title": "STAGE: Kaspar",
@@ -144,16 +148,12 @@
     "title": 1798736253817
    }
   },
-  "mulligan": {
-   "title": "Mulligan",
-   "blurb": "A free day with nothing planned. If there's a day you can't do a project, swap this one onto it.",
-   "goal": "You took the day off, or used it to catch up.",
+  "bake-off": {
+   "title": "Blind prompt bake-off",
+   "blurb": "Send one prompt to several models, shuffle the answers, pick a favorite, and only then see who wrote it.",
+   "goal": "You've judged ten rounds and written down what surprised you.",
    "done": false,
-   "t": {
-    "title": 1798736045656,
-    "blurb": 1798736045656,
-    "goal": 1798736045656
-   }
+   "t": {}
   },
   "syllabus-lab-1": {
    "title": "Collect",
@@ -225,13 +225,14 @@
    }
   },
   "recipe-list": {
-   "title": "INTERFACE: Recipe list",
-   "blurb": "Make one page that lists all your recipes and is quick to search on a phone, by name, by ingredient and by how long each one takes.",
-   "goal": "You can find something to cook tonight in under ten seconds.",
+   "title": "Untitled project",
+   "blurb": "",
+   "goal": "",
    "done": false,
    "t": {
-    "blurb": 1798735616711,
-    "goal": 1798735616711
+    "blurb": 1798737180986,
+    "goal": 1798737182250,
+    "title": 1798737178857
    }
   },
   "fridge-recipes": {
@@ -353,6 +354,17 @@
    "goal": "The page is public and you've sent it to somebody.",
    "done": false,
    "t": {}
+  },
+  "mulligan": {
+   "title": "Mulligan",
+   "blurb": "A free day with nothing planned. If there's a day you can't do a project, swap this one onto it.",
+   "goal": "You took the day off, or used it to catch up.",
+   "done": false,
+   "t": {
+    "title": 1798736045656,
+    "blurb": 1798736045656,
+    "goal": 1798736045656
+   }
   }
  }
 }
