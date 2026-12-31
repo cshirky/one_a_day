@@ -1,0 +1,306 @@
+{
+ "month": "2027-01",
+ "order": [
+  "word-clock",
+  "audio-guide-1",
+  "audio-guide-2",
+  "recipe-timeline",
+  "wiki-time-1",
+  "wiki-time-2",
+  "wiki-time-3",
+  "terminal-postcard",
+  "where-was-i-1",
+  "where-was-i-2",
+  "arguing-chart",
+  "bake-off",
+  "syllabus-lab-1",
+  "syllabus-lab-2",
+  "syllabus-lab-3",
+  "syllabus-lab-4",
+  "poster",
+  "decade-palette",
+  "book-spines",
+  "tiny-newspaper",
+  "museum-mystery-1",
+  "museum-mystery-2",
+  "museum-mystery-3",
+  "annotated-walk",
+  "explain-back",
+  "odd-data",
+  "bookmarklet",
+  "data-song",
+  "failure-museum",
+  "month-review-1",
+  "month-review-2"
+ ],
+ "orderU": 0,
+ "shareNotes": false,
+ "shareU": 0,
+ "projects": {
+  "word-clock": {
+   "title": "A clock that speaks in words",
+   "blurb": "A web page that tells the time as a sentence (“nearly twenty past nine”) and changes mood through the day. A deliberately small start.",
+   "goal": "It is live on a URL and you've left it open for an hour.",
+   "done": false,
+   "t": {}
+  },
+  "audio-guide-1": {
+   "title": "Write the tour",
+   "blurb": "Choose five works from a museum's open collection and have AI draft a 60-second script for each. Check every claim against the museum's own page.",
+   "goal": "Five fact-checked scripts sit next to their images.",
+   "series": "Pocket audio guide",
+   "part": 1,
+   "of": 2,
+   "done": false,
+   "t": {}
+  },
+  "audio-guide-2": {
+   "title": "Give it a voice",
+   "blurb": "Turn the scripts into audio and build a phone-friendly page with one big play button per work.",
+   "goal": "You can listen to the whole tour on your phone, screen locked.",
+   "series": "Pocket audio guide",
+   "part": 2,
+   "of": 2,
+   "done": false,
+   "t": {}
+  },
+  "recipe-timeline": {
+   "title": "Recipes as timelines",
+   "blurb": "Paste in a recipe and get back a picture of it: what happens in parallel, what waits, and when your hands are actually busy.",
+   "goal": "You could cook dinner from the drawing alone.",
+   "done": false,
+   "t": {}
+  },
+  "wiki-time-1": {
+   "title": "Fetch the past",
+   "blurb": "Pull the full revision history of one contentious article and pick 50 snapshots that show it changing.",
+   "goal": "A local file holds 50 dated versions of the article.",
+   "series": "Wikipedia time machine",
+   "part": 1,
+   "of": 3,
+   "done": false,
+   "t": {}
+  },
+  "wiki-time-2": {
+   "title": "Build the slider",
+   "blurb": "A page where dragging a slider moves the article through time, with additions and deletions highlighted.",
+   "goal": "You can scrub from the first version to today without a stutter.",
+   "series": "Wikipedia time machine",
+   "part": 2,
+   "of": 3,
+   "done": false,
+   "t": {}
+  },
+  "wiki-time-3": {
+   "title": "Find the drama",
+   "blurb": "Have AI label the turning points (edit wars, rewrites, vandalism), then check its story against the talk page.",
+   "goal": "The slider has at least five annotated moments you believe.",
+   "series": "Wikipedia time machine",
+   "part": 3,
+   "of": 3,
+   "done": false,
+   "t": {}
+  },
+  "terminal-postcard": {
+   "title": "Terminal postcards",
+   "blurb": "A command that turns a photo and a short message into a colourful text-mode postcard you can paste to a friend.",
+   "goal": "You've sent one to somebody.",
+   "done": false,
+   "t": {}
+  },
+  "where-was-i-1": {
+   "title": "Capture",
+   "blurb": "A one-button Android app: tap it, say what you were in the middle of, and it saves a timestamped note.",
+   "goal": "It records and transcribes on your real phone.",
+   "series": "“Where was I?” for Android",
+   "part": 1,
+   "of": 2,
+   "done": false,
+   "t": {}
+  },
+  "where-was-i-2": {
+   "title": "Resume",
+   "blurb": "Add a home screen widget that shows the last thing you were doing and how long ago that was.",
+   "goal": "The widget has reminded you of something you had forgotten.",
+   "series": "“Where was I?” for Android",
+   "part": 2,
+   "of": 2,
+   "done": false,
+   "t": {}
+  },
+  "arguing-chart": {
+   "title": "The chart that argues back",
+   "blurb": "Load a dataset, make a chart, and have AI write the strongest honest case against what the chart seems to show.",
+   "goal": "One chart has changed your mind, or failed to for a good reason.",
+   "done": false,
+   "t": {}
+  },
+  "bake-off": {
+   "title": "Blind prompt bake-off",
+   "blurb": "Send one prompt to several models, shuffle the answers, pick a favourite, and only then see who wrote it.",
+   "goal": "You've judged ten rounds and written down what surprised you.",
+   "done": false,
+   "t": {}
+  },
+  "syllabus-lab-1": {
+   "title": "Collect",
+   "blurb": "Gather 20 to 30 public syllabi on one topic and convert them all to clean, comparable text.",
+   "goal": "Every syllabus is in one folder in one format.",
+   "series": "Syllabus lab",
+   "part": 1,
+   "of": 4,
+   "done": false,
+   "t": {}
+  },
+  "syllabus-lab-2": {
+   "title": "Extract",
+   "blurb": "Have AI pull out readings, assignments and policies as structured data. Hand-check five to measure the error rate.",
+   "goal": "You have a table, and you know how wrong it is.",
+   "series": "Syllabus lab",
+   "part": 2,
+   "of": 4,
+   "done": false,
+   "t": {}
+  },
+  "syllabus-lab-3": {
+   "title": "Explore",
+   "blurb": "Build an interactive view: which readings recur, which appear only once, and what gets assigned in week one.",
+   "goal": "You can answer a question you couldn't answer on day one.",
+   "series": "Syllabus lab",
+   "part": 3,
+   "of": 4,
+   "done": false,
+   "t": {}
+  },
+  "syllabus-lab-4": {
+   "title": "Generate",
+   "blurb": "Use the collection to draft a syllabus for a course that doesn't exist yet, with every reading verified as real.",
+   "goal": "A colleague could read it without spotting the seams.",
+   "series": "Syllabus lab",
+   "part": 4,
+   "of": 4,
+   "done": false,
+   "t": {}
+  },
+  "poster": {
+   "title": "A generative poster",
+   "blurb": "Write code that draws a poster for an imaginary lecture, different on every reload, and good enough to print.",
+   "goal": "One version is worth putting on a wall.",
+   "done": false,
+   "t": {}
+  },
+  "decade-palette": {
+   "title": "The colour of a decade",
+   "blurb": "Extract palettes from open-access paintings, decade by decade, and lay them out as one long stripe.",
+   "goal": "You can point at the stripe and say something true about art history.",
+   "done": false,
+   "t": {}
+  },
+  "book-spines": {
+   "title": "A shelf of spines",
+   "blurb": "Turn a list of books you've read into a drawn bookshelf, where thickness is page count and colour is mood.",
+   "goal": "Your last 20 books are on the shelf.",
+   "done": false,
+   "t": {}
+  },
+  "tiny-newspaper": {
+   "title": "A newspaper for one",
+   "blurb": "A single printable front page built from sources you choose, with a strict limit of 400 words.",
+   "goal": "You've read it on paper with coffee.",
+   "done": false,
+   "t": {}
+  },
+  "museum-mystery-1": {
+   "title": "Plot it",
+   "blurb": "Design a short detective game set in a museum where each clue is a detail in a real artwork.",
+   "goal": "The whole mystery works on paper, solution included.",
+   "series": "Museum mystery",
+   "part": 1,
+   "of": 3,
+   "done": false,
+   "t": {}
+  },
+  "museum-mystery-2": {
+   "title": "Make it playable",
+   "blurb": "Build the rooms, the zoomable paintings and the notebook that tracks clues.",
+   "goal": "You can play from start to finish, ugly but working.",
+   "series": "Museum mystery",
+   "part": 2,
+   "of": 3,
+   "done": false,
+   "t": {}
+  },
+  "museum-mystery-3": {
+   "title": "Watch someone play",
+   "blurb": "Hand it to one person, say nothing, take notes, and fix the three worst problems.",
+   "goal": "Somebody else has solved it.",
+   "series": "Museum mystery",
+   "part": 3,
+   "of": 3,
+   "done": false,
+   "t": {}
+  },
+  "annotated-walk": {
+   "title": "An annotated walk",
+   "blurb": "Take a walk, photograph ten things, and have AI help turn them into an illustrated map with a paragraph for each stop.",
+   "goal": "The map would make someone else want to take the walk.",
+   "done": false,
+   "t": {}
+  },
+  "explain-back": {
+   "title": "The explain-it-back tutor",
+   "blurb": "A tutor that refuses to lecture: you explain a concept to it, and it only asks questions where your explanation is thin.",
+   "goal": "It has caught a real gap in something you teach.",
+   "done": false,
+   "t": {}
+  },
+  "odd-data": {
+   "title": "An odd dataset",
+   "blurb": "Find the strangest public dataset you can and give it a proper dashboard, taken completely seriously.",
+   "goal": "The page contains one genuinely interesting finding.",
+   "done": false,
+   "t": {}
+  },
+  "bookmarklet": {
+   "title": "One useful bookmarklet",
+   "blurb": "Pick a website that annoys you daily and fix it with a single bookmark that rearranges the page.",
+   "goal": "It's in your bookmarks bar and you've used it twice.",
+   "done": false,
+   "t": {}
+  },
+  "data-song": {
+   "title": "Listen to a dataset",
+   "blurb": "Map a time series to sound and find out whether your ears notice something your eyes missed.",
+   "goal": "A 30-second piece you'd play for someone.",
+   "done": false,
+   "t": {}
+  },
+  "failure-museum": {
+   "title": "The museum of failures",
+   "blurb": "Curate the month's best AI mistakes as an exhibition, with wall labels explaining what went wrong and why.",
+   "goal": "At least eight exhibits are on display.",
+   "done": false,
+   "t": {}
+  },
+  "month-review-1": {
+   "title": "Read it all back",
+   "blurb": "Export your notes and impressions. Look for patterns yourself first, then ask AI to do the same and compare.",
+   "goal": "Two lists of lessons: yours and the machine's.",
+   "series": "The month in review",
+   "part": 1,
+   "of": 2,
+   "done": false,
+   "t": {}
+  },
+  "month-review-2": {
+   "title": "Publish the month",
+   "blurb": "Make one page that links every project with a line on what each one taught you.",
+   "goal": "The page is public and you've sent it to somebody.",
+   "series": "The month in review",
+   "part": 2,
+   "of": 2,
+   "done": false,
+   "t": {}
+  }
+ }
+}

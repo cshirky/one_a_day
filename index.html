@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One a Day: January 2027</title>
+<meta name="description" content="Thirty-one days of making things with AI.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23c2410c'/><path d='M13 10l5-3v18' fill='none' stroke='white' stroke-width='4'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#e6edf2;--card:#fff;--ink:#14273a;--soft:#50657a;--line:#c5d2dc;--hot:#c2410c;--on-hot:#fff;--field:#f5f8fa;
+--s0:#0f766e;--s1:#7e3f98;--s2:#a16207;--s3:#2563a8;--s4:#b0305c;--s5:#4d7c0f}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1b27;--card:#1a2a3a;--ink:#e8eff5;--soft:#a0b3c4;--line:#31465a;--hot:#fb8a4c;--on-hot:#1b0d04;--field:#13212e;
+--s0:#4cc4b8;--s1:#c793dd;--s2:#dcab45;--s3:#7db4ec;--s4:#f088ab;--s5:#a3cf5c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.45 Archivo,system-ui,sans-serif}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+main{max-width:1560px;margin:auto;padding:16px}
+#grid{display:grid;gap:10px;grid-template-columns:minmax(0,1fr);list-style:none;margin:0;padding:0}
+header{padding:12px 4px 20px}
+h1{font-size:clamp(3rem,7.5vw,6.8rem);line-height:.86;margin:0 0 14px;font-weight:800;font-stretch:75%;letter-spacing:-.02em;text-wrap:balance}
+header p{margin:0 0 14px;max-width:52ch;color:var(--soft)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:8px 13px;cursor:pointer;font-weight:600;min-height:40px}
+.btn:hover{border-color:var(--ink)}
+.btn.main{background:var(--hot);border-color:var(--hot);color:var(--on-hot)}
+#status{font-size:.9rem;color:var(--soft);margin:12px 0 0;min-height:1.4em}
+.day{position:relative;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:6px;cursor:grab;min-width:0}
+.day:hover{border-color:var(--soft)}
+.top{display:flex;align-items:baseline;gap:8px;color:var(--soft);font-size:.85rem}
+.num{font-size:1.9rem;line-height:1;font-weight:800;font-stretch:75%;color:var(--ink);font-variant-numeric:tabular-nums}
+.grip{margin-left:auto;align-self:center;padding:8px;margin-block:-8px;margin-right:-8px;touch-action:none;cursor:grab;display:flex}
+.grip svg{fill:var(--soft)}
+.open{border:0;background:none;text-align:left;padding:0;font-weight:700;font-size:1.05rem;line-height:1.2;cursor:pointer;overflow-wrap:anywhere}
+.ser{font-size:.82rem;font-weight:600;color:var(--c);line-height:1.25}
+.pips{display:flex;gap:3px;margin-top:4px}.pips i{height:5px;flex:1;max-width:26px;border-radius:3px;border:1px solid var(--c)}.pips i.on{background:var(--c)}
+.blurb{margin:0;font-size:.88rem;line-height:1.35;color:var(--soft);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+.marks:empty{display:none}
+.marks{margin-top:auto;font-size:.82rem;color:var(--soft);display:flex;gap:10px;flex-wrap:wrap}
+.today{border:2px solid var(--hot)}.today .num{color:var(--hot)}
+.done .open{text-decoration:line-through;text-decoration-thickness:1px;color:var(--soft)}
+.over{outline:3px solid var(--hot);outline-offset:1px}
+.held{opacity:.35}
+.ghost{position:fixed;z-index:50;pointer-events:none;margin:0;box-shadow:0 14px 34px #0005;rotate:1.5deg}
+body.dragging,body.dragging *{cursor:grabbing!important;user-select:none}
+@media(min-width:620px) and (max-width:1049px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}header{grid-column:1/-1}}
+@media(min-width:1050px){.day{min-height:172px}#grid{grid-template-columns:repeat(7,minmax(0,1fr))}header{grid-column:span 4;padding-right:24px}}
+dialog{border:0;border-radius:12px;background:var(--card);color:var(--ink);width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:22px;overflow:auto}
+dialog::backdrop{background:#08131dAA}
+dialog h2{margin:0;font-size:1.35rem;line-height:1.2}
+.head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:14px}
+label{display:block;font-weight:600;margin:14px 0 4px}
+input[type=text],input[type=password],textarea,select{width:100%;background:var(--field);border:1px solid var(--line);border-radius:6px;padding:9px 11px}
+textarea{resize:vertical;field-sizing:content;min-height:4.2em}
+#f-impression{min-height:7em}
+.check{display:flex;gap:9px;align-items:flex-start;font-weight:600}.check input{width:20px;height:20px;margin:1px 0;accent-color:var(--hot);flex:none}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:end}
+.hint{font-size:.9rem;color:var(--soft);margin:5px 0 0}
+dialog a{color:var(--s3)}ol{padding-left:1.3em}li{margin:5px 0}#grid>li{margin:0}
+</style>
+</head>
+<body>
+<main>
+<ul id="grid"></ul>
+</main>
+
+<dialog id="card" aria-labelledby="c-head">
+ <div class="head"><h2 id="c-head"></h2><button class="btn" data-close>Close</button></div>
+ <p id="c-series" class="hint"></p>
+ <label for="f-title">Project</label><input type="text" id="f-title" data-f="title">
+ <label for="f-blurb">What to make</label><textarea id="f-blurb" data-f="blurb"></textarea>
+ <label for="f-goal">Done when</label><textarea id="f-goal" data-f="goal" style="min-height:2.6em"></textarea>
+ <label for="f-notes">Notes</label><textarea id="f-notes" data-f="notes" placeholder="Ideas, links, things to try"></textarea>
+ <label for="f-impression">Impressions</label><textarea id="f-impression" data-f="impression" placeholder="What worked? What surprised you? Would you do it again?"></textarea>
+ <p class="hint" id="c-privacy"></p>
+ <div class="row">
+  <div><label for="f-day">Swap to another day</label><select id="f-day"></select></div>
+  <label class="check" style="margin-bottom:10px"><input type="checkbox" id="f-done" data-f="done">Finished</label>
+ </div>
+</dialog>
+
+<dialog id="sync" aria-labelledby="s-head">
+ <div class="head"><h2 id="s-head">Sync with GitHub</h2><button class="btn" data-close>Close</button></div>
+ <p>Connect once in each browser you use. Your changes then save to the project's repo, so the daily emails follow your latest order.</p>
+ <ol>
+  <li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create a fine-grained token on GitHub</a>. Set it to expire in early February.</li>
+  <li>Under Repository access, choose “Only select repositories” and pick <b>one_a_day</b>.</li>
+  <li>Under Permissions, set <b>Contents</b> to “Read and write”.</li>
+  <li>Paste the token here.</li>
+ </ol>
+ <label for="tok">Token</label><input type="password" id="tok" autocomplete="off" spellcheck="false">
+ <p class="hint">Stored only in this browser and sent only to GitHub.</p>
+ <div class="bar" style="margin-top:12px"><button class="btn main" id="connect">Connect</button><button class="btn" id="forget">Disconnect</button></div>
+ <p id="s-msg" role="status" class="hint"></p>
+ <label class="check"><input type="checkbox" id="share"><span>Include notes and impressions in sync</span></label>
+ <p class="hint">The repo is public, so anyone could read them, and old versions stay in its history even if you turn this off. When this is off, each browser keeps its own notes.</p>
+</dialog>
+
+<script>
+const REPO='cshirky/one_a_day', FILE='plan.json', KEY='one_a_day.plan', TOK='one_a_day.token';
+const DATE=d=>new Date(2027,0,d), PRIVATE=['notes','impression'], FIELDS=['title','blurb','goal','done',...PRIVATE];
+const $=s=>document.querySelector(s), el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let S=null, edits=0, timer, syncing=false, current=null, statusText='';
+let token=localStorage.getItem(TOK)||'';
+
+/* ---- state: each field carries its own timestamp, and the newest wins on merge ---- */
+function merge(a,b){
+  const out=structuredClone(a);
+  if((b.orderU||0)>(a.orderU||0)){out.order=[...b.order];out.orderU=b.orderU}
+  if((b.shareU||0)>(a.shareU||0)){out.shareNotes=b.shareNotes;out.shareU=b.shareU}
+  for(const id in b.projects){
+    const o=out.projects[id], n=b.projects[id];
+    if(!o){out.projects[id]=structuredClone(n);continue}
+    for(const f of FIELDS)if((n.t?.[f]||0)>(o.t[f]||0)){o[f]=n[f];o.t[f]=n.t[f]}
+  }
+  return out;
+}
+function published(s){
+  const o=structuredClone(s);
+  if(!o.shareNotes)for(const p of Object.values(o.projects))for(const f of PRIVATE){delete p[f];delete p.t[f]}
+  return o;
+}
+const canon=v=>JSON.stringify(v,(k,x)=>x&&typeof x=='object'&&!Array.isArray(x)?Object.fromEntries(Object.entries(x).sort(([a],[b])=>a<b?-1:1)):x);
+function store(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch{say('This browser refused to save. Export your journal before closing the page.')}}
+function changed(){edits++;store();if(token){say('Saving…');clearTimeout(timer);timer=setTimeout(sync,2500)}else idle()}
+function setField(id,f,v){const p=S.projects[id];p[f]=v;p.t[f]=Date.now();changed()}
+
+/* ---- GitHub ---- */
+async function gh(method,body){
+  const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${FILE}`+(method=='GET'?`?t=${Date.now()}`:''),
+    {method,cache:'no-store',headers:{Authorization:`Bearer ${token}`,Accept:'application/vnd.github+json'},body:body&&JSON.stringify(body)});
+  if(!r.ok){const e=new Error(r.status);e.status=r.status;throw e}
+  return r.json();
+}
+const enc=s=>{let b='';for(const c of new TextEncoder().encode(s))b+=String.fromCharCode(c);return btoa(b)};
+const dec=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,'')),c=>c.charCodeAt(0)));
+async function sync(force){
+  if(!token||!S)return false;
+  if(syncing){clearTimeout(timer);timer=setTimeout(sync,2500);return false}
+  syncing=true;clearTimeout(timer);
+  try{
+    for(let tries=0;;tries++){
+      const f=await gh('GET'), remote=JSON.parse(dec(f.content));
+      S=merge(S,remote);store();render();
+      const mark=edits, out=published(S);
+      if(force!==true&&canon(out)===canon(remote))break;
+      try{await gh('PUT',{message:'Update plan from the web page',content:enc(JSON.stringify(out,null,1)+'\n'),sha:f.sha})}
+      catch(e){if((e.status==409||e.status==422)&&tries<3)continue;throw e}
+      if(edits===mark)break;
+      force=false;
+    }
+    say('Saved to GitHub at '+new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})+'.');
+    return true;
+  }catch(e){
+    say(e.status==401?'GitHub rejected the token. It may have expired. Open Sync to replace it.'
+      :e.status==403||e.status==404?'The token can’t write to this repo. Give it “Contents: Read and write” for one_a_day.'
+      :'Couldn’t reach GitHub. Your changes are safe in this browser and will be sent next time.');
+    return false;
+  }finally{syncing=false}
+}
+function say(t){statusText=t;const s=$('#status');if(s)s.textContent=t}
+function idle(){say(token?'Connected to GitHub.':S.orderU||edits?'Saved in this browser only. Connect Sync so the emails follow your changes.':'Not synced yet. Connect Sync so the emails follow your changes.')}
+
+/* ---- drawing ---- */
+const seriesNames=()=>[...new Set(Object.values(S.projects).map(p=>p.series).filter(Boolean))];
+const color=p=>`var(--s${seriesNames().indexOf(p.series)%6})`;
+const todayN=()=>{const n=new Date();return n.getFullYear()==2027&&n.getMonth()==0?n.getDate():0};
+function pips(p){const w=el('div','pips');w.setAttribute('aria-hidden','true');for(let i=1;i<=p.of;i++)w.append(el('i',i<=p.part?'on':''));return w}
+function render(){
+  const g=$('#grid'), had=document.activeElement?.closest?.('.day')?.dataset.day;
+  const h=el('li');h.style.display='contents';
+  const hd=el('header');
+  hd.append(el('h1','','One a Day'));
+  const done=S.order.filter(i=>S.projects[i].done).length;
+  hd.append(el('p','',`January 2027: thirty-one days of making things with AI. ${done} of 31 finished. Drag a card onto another to swap their days, or open one to add notes.`));
+  const bar=el('div','bar');
+  const t=todayN();
+  if(t){const b=el('button','btn main','Open today');b.onclick=()=>openCard(t);bar.append(b)}
+  const sy=el('button','btn'+(token?'':' main'),token?'Sync settings':'Connect Sync');sy.onclick=openSync;bar.append(sy);
+  const ex=el('button','btn','Export journal');ex.onclick=exportJournal;bar.append(ex);
+  const st=el('p','',statusText);st.id='status';st.setAttribute('role','status');
+  hd.append(bar,st);h.append(hd);
+  const cards=S.order.map((id,i)=>{
+    const p=S.projects[id], d=i+1, li=el('li','day'+(d==t?' today':'')+(p.done?' done':''));
+    li.dataset.day=d;
+    const top=el('div','top');
+    top.append(el('span','num',d),el('span','',DATE(d).toLocaleDateString('en-US',{weekday:'short'})+(d==t?', today':'')));
+    const gr=el('span','grip');gr.setAttribute('aria-hidden','true');
+    gr.innerHTML='<svg width="12" height="18"><circle cx="3" cy="3" r="1.6"/><circle cx="9" cy="3" r="1.6"/><circle cx="3" cy="9" r="1.6"/><circle cx="9" cy="9" r="1.6"/><circle cx="3" cy="15" r="1.6"/><circle cx="9" cy="15" r="1.6"/></svg>';
+    top.append(gr);li.append(top);
+    li.append(el('button','open',p.title||'Untitled project'));
+    if(p.series){const s=el('div','ser',`${p.series}, day ${p.part} of ${p.of}`);s.style.setProperty('--c',color(p));s.append(pips(p));li.append(s)}
+    if(p.blurb)li.append(el('p','blurb',p.blurb));
+    const m=el('div','marks');
+    if(p.done)m.append(el('span','','Finished'));
+    if(p.notes)m.append(el('span','','Has notes'));
+    if(p.impression)m.append(el('span','','Has impressions'));
+    li.append(m);return li;
+  });
+  g.replaceChildren(h,...cards);
+  if(had)g.querySelector(`[data-day="${had}"] .open`)?.focus({preventScroll:true});
+}
+
+/* ---- moving: swap two days, then keep each multi-day project's parts in sequence ---- */
+function swap(a,b){
+  if(a===b)return;
+  const o=[...S.order];[o[a-1],o[b-1]]=[o[b-1],o[a-1]];
+  for(const name of seriesNames()){
+    const at=o.map((id,i)=>S.projects[id].series===name?i:-1).filter(i=>i>=0);
+    const ids=at.map(i=>o[i]).sort((x,y)=>S.projects[x].part-S.projects[y].part);
+    at.forEach((i,k)=>o[i]=ids[k]);
+  }
+  if(o.every((x,i)=>x===S.order[i])){say('Parts of a multi-day project always stay in order.');return}
+  S.order=o;S.orderU=Date.now();changed();render();
+}
+let drag=null, justDragged=false;
+$('#grid').addEventListener('pointerdown',e=>{
+  const c=e.target.closest('.day');justDragged=false;
+  if(!c||e.button||(e.pointerType!='mouse'&&!e.target.closest('.grip')))return;
+  const r=c.getBoundingClientRect();
+  drag={c,id:e.pointerId,x:e.clientX,y:e.clientY,dx:e.clientX-r.left,dy:e.clientY-r.top,w:r.width,h:r.height,on:false,over:null,px:e.clientX,py:e.clientY};
+  if(e.pointerType=='mouse')e.preventDefault(); // no text selection or native drag
+});
+addEventListener('pointermove',e=>{
+  if(!drag||e.pointerId!==drag.id)return;
+  drag.px=e.clientX;drag.py=e.clientY;
+  if(!drag.on){
+    if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<6)return;
+    drag.on=true;drag.g=drag.c.cloneNode(true);drag.g.classList.add('ghost');delete drag.g.dataset.day;
+    drag.g.style.width=drag.w+'px';drag.g.style.height=drag.h+'px';
+    document.body.append(drag.g);drag.c.classList.add('held');document.body.classList.add('dragging');requestAnimationFrame(edge);
+  }
+  place();
+});
+function place(){
+  drag.g.style.left=drag.px-drag.dx+'px';drag.g.style.top=drag.py-drag.dy+'px';
+  const t=document.elementFromPoint(drag.px,drag.py)?.closest('.day');
+  const over=t&&t!==drag.c?t:null;
+  if(over!==drag.over){drag.over?.classList.remove('over');over?.classList.add('over');drag.over=over}
+}
+function edge(){ // scroll when held near the top or bottom
+  if(!drag?.on)return;
+  const m=70,v=drag.py<m?drag.py-m:drag.py>innerHeight-m?drag.py-innerHeight+m:0;
+  if(v){scrollBy(0,v/5);place()}
+  requestAnimationFrame(edge);
+}
+function endDrag(drop){
+  if(!drag)return;const d=drag;drag=null;
+  if(!d.on)return;
+  justDragged=true;setTimeout(()=>justDragged=false,50);
+  d.g.remove();d.c.classList.remove('held');d.over?.classList.remove('over');document.body.classList.remove('dragging');
+  if(drop&&d.over)swap(+d.c.dataset.day,+d.over.dataset.day);
+}
+addEventListener('pointerup',()=>endDrag(true));
+addEventListener('pointercancel',()=>endDrag(false));
+addEventListener('keydown',e=>{if(e.key=='Escape'&&drag){justDragged=true;endDrag(false)}});
+$('#grid').addEventListener('click',e=>{const c=e.target.closest('.day');if(c&&!justDragged)openCard(+c.dataset.day)});
+
+/* ---- card dialog ---- */
+const privacy=()=>S.shareNotes?'Notes and impressions are synced to the public repo.':'Notes and impressions stay in this browser unless you include them in Sync.';
+function openCard(day,write){
+  const id=S.order[day-1];if(!id)return;current=id;
+  const p=S.projects[id];
+  $('#c-head').textContent=DATE(day).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+  $('#c-series').textContent=p.series?`${p.series}, day ${p.part} of ${p.of}`:'';
+  $('#c-series').hidden=!p.series;
+  for(const f of FIELDS){const i=$('#f-'+f);f=='done'?i.checked=!!p.done:i.value=p[f]||''}
+  $('#c-privacy').textContent=privacy();
+  $('#f-day').replaceChildren(...S.order.map((x,i)=>{const o=el('option','',`${i+1}: ${S.projects[x].title}`);o.value=i+1;return o}));
+  $('#f-day').value=day;
+  if(!$('#card').open)$('#card').showModal();
+  if(write){$('#f-impression').focus();$('#f-impression').scrollIntoView({block:'center'})}
+}
+$('#card').addEventListener('input',e=>{const f=e.target.dataset.f;if(f)setField(current,f,f=='done'?e.target.checked:e.target.value)});
+$('#f-day').onchange=e=>{swap(S.order.indexOf(current)+1,+e.target.value);openCard(S.order.indexOf(current)+1)};
+$('#card').addEventListener('close',()=>{current=null;if(location.hash)history.replaceState(null,'',location.pathname+location.search);render()});
+document.querySelectorAll('dialog').forEach(d=>{
+  d.querySelector('[data-close]').onclick=()=>d.close();
+  let down;d.addEventListener('pointerdown',e=>down=e.target===d);
+  d.addEventListener('click',e=>{const r=d.getBoundingClientRect();if(down&&e.target===d&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))d.close()});
+});
+
+/* ---- sync dialog ---- */
+function openSync(){$('#tok').value='';$('#s-msg').textContent=token?'This browser is connected.':'';$('#share').checked=S.shareNotes;$('#forget').hidden=!token;$('#sync').showModal()}
+$('#connect').onclick=async()=>{
+  const v=$('#tok').value.trim();if(!v){$('#s-msg').textContent='Paste a token first.';return}
+  const old=token;token=v;$('#connect').disabled=true;$('#s-msg').textContent='Checking…';
+  const ok=await sync(true);$('#connect').disabled=false;
+  if(ok){localStorage.setItem(TOK,v);$('#tok').value='';$('#forget').hidden=false;$('#s-msg').textContent='Connected. Changes now save to GitHub.';$('#share').checked=S.shareNotes}
+  else{token=old;$('#s-msg').textContent=statusText||'That didn’t work. Try again.'}
+  render();
+};
+$('#forget').onclick=()=>{token='';localStorage.removeItem(TOK);$('#forget').hidden=true;$('#s-msg').textContent='Disconnected. You can also delete the token on GitHub.';idle();render()};
+$('#share').onchange=e=>{S.shareNotes=e.target.checked;S.shareU=Date.now();changed()};
+
+function exportJournal(){
+  let o='# One a Day: January 2027\n';
+  S.order.forEach((id,i)=>{const p=S.projects[id];
+    o+=`\n## January ${i+1}: ${p.title}\n\n`+(p.series?`*${p.series}, day ${p.part} of ${p.of}*\n\n`:'')+`${p.blurb}\n\nDone when: ${p.goal}\n\nFinished: ${p.done?'yes':'no'}\n`+(p.notes?`\n### Notes\n\n${p.notes}\n`:'')+(p.impression?`\n### Impressions\n\n${p.impression}\n`:'')});
+  const a=el('a');a.href=URL.createObjectURL(new Blob([o],{type:'text/markdown'}));a.download='one_a_day-journal.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+function fromHash(){const h=new URLSearchParams(location.hash.slice(1)),d=+h.get('day');if(d>=1&&d<=31)openCard(d,h.has('write'))}
+
+(async()=>{
+  let saved=null;try{saved=JSON.parse(localStorage.getItem(KEY))}catch{}
+  let remote=null;try{const r=await fetch(FILE,{cache:'no-store'});if(r.ok)remote=await r.json()}catch{}
+  if(!saved&&!remote){$('#grid').append(el('li','','The plan couldn’t be loaded. Check your connection and reload.'));return}
+  S=saved&&remote?merge(saved,remote):saved||remote;
+  idle();
+  if(token){say('Checking GitHub…');render();await sync()}
+  render();fromHash();addEventListener('hashchange',fromHash);
+  let day=todayN();
+  document.addEventListener('visibilitychange',()=>{
+    if(!token){if(!document.hidden&&todayN()!==day){day=todayN();render()}return}
+    if(!drag&&!syncing)sync();
+  });
+})();
+</script>
+</body>
+</html>
