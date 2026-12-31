@@ -194,7 +194,7 @@
    }
   },
   "syllabus-lab-4": {
-   "title": "Generate",
+   "title": "SYLLABUS: Generate",
    "blurb": "Use the collection to draft a syllabus for a course that doesn't exist yet, with every reading verified as real.",
    "goal": "A colleague could read it without spotting the seams.",
    "series": "Syllabus lab",
@@ -202,7 +202,8 @@
    "of": 3,
    "done": false,
    "t": {
-    "series": 1798736697838
+    "series": 1798736697838,
+    "title": 1798760456224
    }
   },
   "poster": {
