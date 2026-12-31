@@ -7,7 +7,7 @@
   "recipe-timeline",
   "kaspar",
   "london-and-rome",
-  "wiki-time-3",
+  "wiki-drama",
   "ubu",
   "video-ocr-yu-lizhongs-book",
   "single-point-grid-calculator",
@@ -31,9 +31,9 @@
   "improve-college-lookup",
   "college-compare-tools",
   "prepare-college-networks",
-  "month-review-2"
+  "publish-the-month"
  ],
- "orderU": 1798691110483,
+ "orderU": 1798691281813,
  "shareNotes": true,
  "shareU": 1798679273289,
  "projects": {
@@ -79,13 +79,10 @@
    "done": false,
    "t": {}
   },
-  "wiki-time-3": {
-   "title": "Find the drama",
-   "blurb": "Have AI label the turning points (edit wars, rewrites, vandalism), then check its story against the talk page.",
-   "goal": "The slider has at least five annotated moments you believe.",
-   "series": "Wikipedia time machine",
-   "part": 3,
-   "of": 3,
+  "wiki-drama": {
+   "title": "Wikipedia drama",
+   "blurb": "Pick one contentious Wikipedia article and have AI find the turning points in its revision history (edit wars, rewrites, vandalism). Check its story against the talk page, then lay the moments out as a one-page timeline.",
+   "goal": "The timeline has at least five moments you believe, each linked to the edit itself.",
    "done": false,
    "t": {}
   },
@@ -271,13 +268,10 @@
    "done": false,
    "t": {}
   },
-  "month-review-2": {
+  "publish-the-month": {
    "title": "Publish the month",
-   "blurb": "Make one page that links every project with a line on what each one taught you.",
+   "blurb": "Read back through your notes and impressions, then make one page that links every project with a line on what each one taught you.",
    "goal": "The page is public and you've sent it to somebody.",
-   "series": "The month in review",
-   "part": 2,
-   "of": 2,
    "done": false,
    "t": {}
   }
