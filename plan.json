@@ -39,11 +39,11 @@
  "projects": {
   "rust-application-to-look-for-changed-files": {
    "title": "CODE: Rust application to look for changed .files",
-   "blurb": "Write a small Rust command-line tool that scans your home folder for dotfiles and lists the ones that were added, edited or deleted since the last time it ran.",
+   "blurb": "Write a small Rust command-line tool that scans your home folder for dotfiles and lists the ones that were added, edited or deleted since the last time it ran. ",
    "goal": "You edit one dotfile, run the tool, and it names that file and nothing else.",
    "done": false,
    "t": {
-    "blurb": 1798735616711,
+    "blurb": 1798744566675,
     "goal": 1798735616711
    }
   },
