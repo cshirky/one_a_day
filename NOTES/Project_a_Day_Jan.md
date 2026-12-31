@@ -1,0 +1,20 @@
+# Project a Day -- January
+- CODE: Rust application to look for changed .files 
+- INTERFACE: New interfaces for describing college data 
+- STAGE: Make a Punch and Judy interface
+- STAGE: Kaspar
+- STAGE: London and Rome 
+- STAGE: Ubu
+- CAPTURE: Video OCR Yu Lizhong's book 
+- PAINT: Single point grid calculator
+- PAINT: Double point grid calculator 
+- INTERFACE: Recipe list
+- CAPTURE: Fridge recipes
+- CAPTURE: Update books list with new photos
+- CAPTURE: Add Kindle books to books
+- CAPTURE: Make kindle notes db
+- INTERFACE: Improve college lookup
+- INTERFACE: College compare tools
+- INTERFACE: Prepare college networks
+- INTERFACE: Prepare college cards
+- INTERFACE: Explore Carnegie categories
