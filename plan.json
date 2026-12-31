@@ -110,13 +110,14 @@
    }
   },
   "ubu": {
-   "title": "STAGE: Ubu",
+   "title": "STAGE: Ubu/Rhoda/M",
    "blurb": "Stage the opening scene of Alfred Jarry's Ubu Roi with crude cut-out puppets, placards in place of scenery, and voices as rude as the drawings.",
    "goal": "The scene runs through, and the first word gets a laugh.",
    "done": false,
    "t": {
     "blurb": 1798735616711,
-    "goal": 1798735616711
+    "goal": 1798735616711,
+    "title": 1798761419642
    }
   },
   "video-ocr-yu-lizhongs-book": {
