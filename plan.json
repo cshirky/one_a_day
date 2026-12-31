@@ -363,14 +363,14 @@
    "t": {}
   },
   "mulligan": {
-   "title": "Mulligan",
-   "blurb": "A free day with nothing planned. If there's a day you can't do a project, swap this one onto it.",
-   "goal": "You took the day off, or used it to catch up.",
+   "title": "P5 Wallpaper",
+   "blurb": "",
+   "goal": "",
    "done": false,
    "t": {
-    "title": 1798736045656,
-    "blurb": 1798736045656,
-    "goal": 1798736045656
+    "title": 1798761247164,
+    "blurb": 1798761249651,
+    "goal": 1798761251050
    }
   }
  }
