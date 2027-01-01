@@ -44,8 +44,10 @@
    "done": false,
    "t": {
     "blurb": 1798744566675,
-    "goal": 1798735616711
-   }
+    "goal": 1798735616711,
+    "notes": 1798824365867
+   },
+   "notes": "I am rebuilding dropbox -- it is more suited to my immediate needs, but it narrow and brittle. "
   },
   "new-interfaces-for-describing-college-data": {
    "title": "INTERFACE: New interfaces for describing college data",
