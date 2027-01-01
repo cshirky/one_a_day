@@ -48,6 +48,9 @@ header p{margin:0 0 14px;max-width:52ch;color:var(--soft)}
 body.dragging,body.dragging *{cursor:grabbing!important;user-select:none}
 @media(min-width:620px) and (max-width:1049px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}header{grid-column:1/-1}}
 @media(min-width:1050px){.day{min-height:172px}#grid{grid-template-columns:repeat(7,minmax(0,1fr))}header{grid-column:span 4;padding-right:24px}}
+#pad{margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px}
+#pad h2{margin:0;font-size:1.35rem;line-height:1.2}
+#pad textarea{margin-top:10px;min-height:9em}
 dialog{border:0;border-radius:12px;background:var(--card);color:var(--ink);width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:22px;overflow:auto}
 dialog::backdrop{background:#08131dAA}
 dialog h2{margin:0;font-size:1.35rem;line-height:1.2}
@@ -65,6 +68,11 @@ dialog a{color:var(--s3)}ol{padding-left:1.3em}li{margin:5px 0}#grid>li{margin:0
 <body>
 <main>
 <ul id="grid"></ul>
+<section id="pad">
+ <h2 id="pad-head">Scratch pad</h2>
+ <p class="hint">Ideas without a day yet, one per line. <span id="pad-privacy"></span></p>
+ <textarea id="ideas" aria-labelledby="pad-head" placeholder="Type an idea, then press Enter for the next one"></textarea>
+</section>
 </main>
 
 <dialog id="card" aria-labelledby="c-head">
@@ -95,8 +103,8 @@ dialog a{color:var(--s3)}ol{padding-left:1.3em}li{margin:5px 0}#grid>li{margin:0
  <p class="hint">Stored only in this browser and sent only to GitHub.</p>
  <div class="bar" style="margin-top:12px"><button class="btn main" id="connect">Connect</button><button class="btn" id="forget">Disconnect</button></div>
  <p id="s-msg" role="status" class="hint"></p>
- <label class="check"><input type="checkbox" id="share"><span>Include notes and impressions in sync</span></label>
- <p class="hint">The repo is public, so anyone could read them, and old versions stay in its history even if you turn this off. When this is off, each browser keeps its own notes.</p>
+ <label class="check"><input type="checkbox" id="share"><span>Include notes, impressions and the scratch pad in sync</span></label>
+ <p class="hint">The repo is public, so anyone could read them, and old versions stay in its history even if you turn this off. When this is off, each browser keeps its own.</p>
 </dialog>
 
 <script>
@@ -111,6 +119,7 @@ function merge(a,b){
   const out=structuredClone(a);
   if((b.orderU||0)>(a.orderU||0)){out.order=[...b.order];out.orderU=b.orderU}
   if((b.shareU||0)>(a.shareU||0)){out.shareNotes=b.shareNotes;out.shareU=b.shareU}
+  if((b.ideasU||0)>(a.ideasU||0)){out.ideas=b.ideas;out.ideasU=b.ideasU}
   for(const id in b.projects){
     const o=out.projects[id], n=b.projects[id];
     if(!o){out.projects[id]=structuredClone(n);continue}
@@ -121,7 +130,10 @@ function merge(a,b){
 }
 function published(s){
   const o=structuredClone(s);
-  if(!o.shareNotes)for(const p of Object.values(o.projects))for(const f of PRIVATE){delete p[f];delete p.t[f]}
+  if(!o.shareNotes){
+    for(const p of Object.values(o.projects))for(const f of PRIVATE){delete p[f];delete p.t[f]}
+    delete o.ideas;delete o.ideasU;
+  }
   return o;
 }
 const canon=v=>JSON.stringify(v,(k,x)=>x&&typeof x=='object'&&!Array.isArray(x)?Object.fromEntries(Object.entries(x).sort(([a],[b])=>a<b?-1:1)):x);
@@ -181,6 +193,7 @@ function render(){
   const t=todayN();
   if(t){const b=el('button','btn main','Open today');b.onclick=()=>openCard(t);bar.append(b)}
   const sy=el('button','btn'+(token?'':' main'),token?'Sync settings':'Connect Sync');sy.onclick=openSync;bar.append(sy);
+  const pd=el('button','btn','Scratch pad');pd.onclick=()=>{$('#pad').scrollIntoView({block:'center'});$('#ideas').focus({preventScroll:true})};bar.append(pd);
   const ex=el('button','btn','Export journal');ex.onclick=exportJournal;bar.append(ex);
   const st=el('p','',statusText);st.id='status';st.setAttribute('role','status');
   hd.append(bar,st);h.append(hd);
@@ -201,9 +214,17 @@ function render(){
     if(p.impression)m.append(el('span','','Has impressions'));
     li.append(m);return li;
   });
-  g.replaceChildren(h,...cards);
+  g.replaceChildren(h,...cards);drawPad();
   if(had)g.querySelector(`[data-day="${had}"] .open`)?.focus({preventScroll:true});
 }
+
+/* ---- scratch pad: lives outside the grid, so redrawing the cards never interrupts typing ---- */
+function drawPad(){
+  const i=$('#ideas'), v=S.ideas||'';
+  if(i.value!==v){const at=i.selectionStart;i.value=v;if(document.activeElement===i)i.setSelectionRange(at,at)} // only when another browser's version is newer
+  $('#pad-privacy').textContent=S.shareNotes?(token?'They sync to the public repo, where anyone can read them.':'Saved in this browser only for now. Once you connect Sync, they go to the public repo.'):'They stay in this browser unless you include notes in Sync.';
+}
+$('#ideas').addEventListener('input',e=>{if(!S)return;S.ideas=e.target.value;S.ideasU=Date.now();changed()});
 
 /* ---- moving: swap two days, then keep each multi-day project's parts in sequence ---- */
 function swap(a,b){
@@ -295,12 +316,13 @@ $('#connect').onclick=async()=>{
   render();
 };
 $('#forget').onclick=()=>{token='';localStorage.removeItem(TOK);$('#forget').hidden=true;$('#s-msg').textContent='Disconnected. You can also delete the token on GitHub.';idle();render()};
-$('#share').onchange=e=>{S.shareNotes=e.target.checked;S.shareU=Date.now();changed()};
+$('#share').onchange=e=>{S.shareNotes=e.target.checked;S.shareU=Date.now();changed();drawPad()};
 
 function exportJournal(){
   let o='# One a Day: January 2027\n';
   S.order.forEach((id,i)=>{const p=S.projects[id];
     o+=`\n## January ${i+1}: ${p.title}\n\n`+(p.series?`*${p.series}, day ${p.part} of ${p.of}*\n\n`:'')+`${p.blurb}\n\nDone when: ${p.goal}\n\nFinished: ${p.done?'yes':'no'}\n`+(p.notes?`\n### Notes\n\n${p.notes}\n`:'')+(p.impression?`\n### Impressions\n\n${p.impression}\n`:'')});
+  if(S.ideas?.trim())o+='\n## Scratch pad\n\n'+S.ideas.split('\n').filter(x=>x.trim()).map(x=>`- ${x.trim()}\n`).join('');
   const a=el('a');a.href=URL.createObjectURL(new Blob([o],{type:'text/markdown'}));a.download='one_a_day-journal.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 }
 function fromHash(){const h=new URLSearchParams(location.hash.slice(1)),d=+h.get('day');if(d>=1&&d<=31)openCard(d,h.has('write'))}
