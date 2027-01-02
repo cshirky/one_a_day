@@ -150,12 +150,12 @@
   },
   "arguing-chart": {
    "title": "STUDIO: Write one Wikipedia article",
-   "blurb": "Write draft Wikiepdia article for one artist ",
+   "blurb": "Write draft Wikiepdia article for one artist in the ",
    "goal": "One chart has changed your mind, or failed to for a good reason.",
    "done": false,
    "t": {
     "title": 1798908979858,
-    "blurb": 1798909004065
+    "blurb": 1798909006020
    }
   },
   "bake-off": {
