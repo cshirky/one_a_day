@@ -3,7 +3,7 @@
  "order": [
   "rust-application-to-look-for-changed-files",
   "recipe-timeline",
-  "kaspar",
+  "arguing-chart",
   "make-a-punch-and-judy-interface",
   "museum-mystery-1",
   "fridge-recipes",
@@ -13,7 +13,7 @@
   "ubu",
   "single-point-grid-calculator",
   "double-point-grid-calculator",
-  "arguing-chart",
+  "kaspar",
   "prepare-college-networks",
   "syllabus-lab-1",
   "syllabus-lab-3",
@@ -33,7 +33,7 @@
   "mulligan",
   "publish-the-month"
  ],
- "orderU": 1798908947571,
+ "orderU": 1798908952419,
  "shareNotes": true,
  "shareU": 1798679273289,
  "projects": {
