@@ -150,11 +150,12 @@
   },
   "arguing-chart": {
    "title": "BLANK",
-   "blurb": "Load a dataset, make a chart, and have AI write the strongest honest case against what the chart seems to show.",
+   "blurb": "",
    "goal": "One chart has changed your mind, or failed to for a good reason.",
    "done": false,
    "t": {
-    "title": 1798908729185
+    "title": 1798908729185,
+    "blurb": 1798908732441
    }
   },
   "bake-off": {
