@@ -252,11 +252,11 @@
   },
   "fridge-recipes": {
    "title": "CAPTURE: Fridge recipes",
-   "blurb": "Photograph the recipes stuck to the fridge, have AI transcribe them, and add them to the recipe list. Keep the handwritten changes, since those are the best part.",
+   "blurb": "Photograph the recipes stuck to the fridge, make an email interface to have AI transcribe them, and add them to the recipe list. Keep the handwritten changes, since those are the best part.",
    "goal": "Every recipe on the fridge is in the list, with its quantities checked against the paper.",
    "done": false,
    "t": {
-    "blurb": 1798735616711,
+    "blurb": 1798908909169,
     "goal": 1798735616711
    }
   },
