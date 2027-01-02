@@ -151,12 +151,12 @@
   "arguing-chart": {
    "title": "STUDIO: Write one Wikipedia article",
    "blurb": "Write draft Wikiepdia article for one artist in the Studio museum collection",
-   "goal": "on",
+   "goal": "one B",
    "done": false,
    "t": {
     "title": 1798908979858,
     "blurb": 1798909042788,
-    "goal": 1798909045633
+    "goal": 1798909048012
    }
   },
   "bake-off": {
