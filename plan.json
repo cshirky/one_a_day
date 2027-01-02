@@ -76,13 +76,14 @@
    "title": "INTERFACE: Recipe book interface",
    "blurb": "Take my existing recipe docs and make a starrable and dragable front-end interface wtih tags. Serch on phone",
    "goal": "I can select 3 recipes that get made in one dinner, and call up all vegan recipes together",
-   "done": false,
+   "done": true,
    "t": {
     "title": 1798736365725,
     "blurb": 1798737057404,
     "goal": 1798736064575,
     "notes": 1798824616745,
-    "impression": 1798900613864
+    "impression": 1798900613864,
+    "done": 1798900616749
    },
    "notes": "doc and spreadsheet views?\nhttps://docs.google.com/document/d/1Pvqj4ilZ-NYte-sXngmG0naIbetYqwQ6p1mdvb039kE/edit?tab=t.0#heading=h.8g8iiwlmo7qk",
    "impression": "Interface features are easier to see than plan. The steps up in infra from private to public, and from public to editable, are significant."
