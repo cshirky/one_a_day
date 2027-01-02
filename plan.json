@@ -149,12 +149,12 @@
    }
   },
   "arguing-chart": {
-   "title": "BLAN",
+   "title": "",
    "blurb": "",
    "goal": "One chart has changed your mind, or failed to for a good reason.",
    "done": false,
    "t": {
-    "title": 1798908962317,
+    "title": 1798908962910,
     "blurb": 1798908732441
    }
   },
